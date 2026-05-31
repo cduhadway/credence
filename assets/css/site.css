@@ -1,0 +1,50 @@
+/* Custom styles layered on top of Tailwind (Play CDN).
+   Keep this small — reach for Tailwind utility classes in the HTML first.
+   Confidence badges live here as plain CSS so every page renders them the same. */
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+}
+
+/* Give anchored sections breathing room when jumped to via #id. */
+[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* --- Confidence badges -----------------------------------------------------
+   Bands map to approximate credence ranges (see method.html):
+     extreme     ≥ 98%      very-high   90–98%     high        80–90%
+     medium-high 65–80%     medium      45–65%     open        no credence yet
+*/
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-radius: 9999px;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.badge-extreme     { background: #d1fae5; color: #065f46; }
+.badge-very-high   { background: #cfe3ff; color: #1e40af; }
+.badge-high        { background: #e0e7ff; color: #3730a3; }
+.badge-medium-high { background: #fef3c7; color: #92400e; }
+.badge-medium      { background: #ffedd5; color: #9a3412; }
+.badge-open        { background: #eef2f6; color: #475569; }
+
+/* A faint dot before the band label, tinted to match. */
+.badge::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 9999px;
+  background: currentColor;
+  opacity: 0.65;
+}

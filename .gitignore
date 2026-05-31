@@ -1,0 +1,18 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Node (only if/when we add tooling later)
+node_modules/
+npm-debug.log*
+
+# Local env / secrets
+.env
+.env.local
+
+# Claude Code local (machine-specific) settings
+.claude/settings.local.json

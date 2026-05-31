@@ -1,0 +1,87 @@
+<!doctype html>
+<!--
+  BELIEF TEMPLATE — copy this file to beliefs/<slug>.html for a new belief.
+  Then: (1) fill in title, claim, badge, date; (2) write each section;
+  (3) add a linked <li> to beliefs/index.html under the right chapter.
+  Badge classes: badge-extreme | badge-very-high | badge-high | badge-medium-high | badge-medium | badge-open
+-->
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CLAIM — Credence</title>
+  <meta name="description" content="One-line summary of the belief." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="../assets/css/site.css" />
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+  <header class="border-b border-black/10">
+    <nav class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <a href="../index.html" class="font-serif text-xl font-semibold tracking-tight">Credence</a>
+      <ul class="flex items-center gap-5 text-sm text-ink-soft sm:gap-6">
+        <li><a href="index.html" class="hover:text-accent">Beliefs</a></li>
+        <li><a href="../graph.html" class="hover:text-accent">Graph</a></li>
+        <li><a href="../creed.html" class="hover:text-accent">Creed</a></li>
+        <li><a href="../method.html" class="hover:text-accent">Method</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-prose px-6 py-16">
+    <a href="index.html" class="text-sm text-ink-faint hover:text-accent">&larr; All beliefs</a>
+    <p class="mt-6 text-sm uppercase tracking-widest text-ink-faint">CHAPTER · e.g. III. Theology</p>
+    <h1 class="mt-2 font-serif text-3xl font-semibold leading-tight tracking-tight">CLAIM, stated precisely.</h1>
+    <div class="mt-5 flex flex-wrap items-center gap-3 text-sm">
+      <span class="badge badge-high">High · 80–90%</span>
+      <span class="text-ink-faint">Last updated <time datetime="2026-05-31">31 May 2026</time></span>
+    </div>
+
+    <h2 class="mt-12 font-serif text-xl font-semibold tracking-tight">Why I believe it</h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-ink-soft">
+      <p>The argument, in plain prose.</p>
+    </div>
+
+    <h2 class="mt-10 font-serif text-xl font-semibold tracking-tight">What it rests on</h2>
+    <ul class="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-ink-soft">
+      <li>A dependency, ideally <a href="god-exists.html" class="text-accent hover:underline">linked to another belief</a>.</li>
+    </ul>
+
+    <h2 class="mt-10 font-serif text-xl font-semibold tracking-tight">Best objections</h2>
+    <ul class="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-ink-soft">
+      <li>The strongest case against, made honestly.</li>
+    </ul>
+
+    <h2 class="mt-10 font-serif text-xl font-semibold tracking-tight">What would change my mind</h2>
+    <ul class="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-ink-soft">
+      <li>The observation or argument that would lower the credence.</li>
+    </ul>
+
+    <h2 class="mt-10 font-serif text-xl font-semibold tracking-tight">Sources &amp; influences</h2>
+    <ul class="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-ink-soft">
+      <li>Thinker — what they contribute. (See <a href="../sources.html" class="text-accent hover:underline">influences</a>.)</li>
+    </ul>
+
+    <h2 class="mt-10 font-serif text-xl font-semibold tracking-tight">Implications</h2>
+    <ul class="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-ink-soft">
+      <li>What follows downstream if this holds.</li>
+    </ul>
+
+    <h2 class="mt-10 font-serif text-xl font-semibold tracking-tight">Changelog</h2>
+    <ol class="mt-4 space-y-3 border-l-2 border-black/10 pl-5 text-sm text-ink-soft">
+      <li><span class="font-semibold text-ink tabular-nums">2026-05-31 · High</span><span class="block">Initial entry.</span></li>
+    </ol>
+  </main>
+
+  <footer class="border-t border-black/10">
+    <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-6 py-10 text-sm text-ink-faint">
+      <p>Credence — a personal systematic belief system.</p>
+      <p class="flex gap-4">
+        <a href="../graph.html" class="hover:text-accent">Belief graph</a>
+        <a href="../method.html" class="hover:text-accent">Method</a>
+      </p>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
